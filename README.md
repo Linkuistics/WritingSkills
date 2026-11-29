@@ -2,7 +2,7 @@
 
 > **Archived.** This repository moved into
 > [Ravel](https://github.com/Linkuistics/Ravel), in
-> [`packs/writing/`](https://github.com/Linkuistics/Ravel/tree/main/packs/writing). Make each
+> [`skills/writing/`](https://github.com/Linkuistics/Ravel/tree/main/skills/writing). Make each
 > change there. This repository is read-only. It keeps the history from
 > before the move.
 
